@@ -3,6 +3,8 @@ Git Commands
 
 _A list of my commonly used Git commands_
 
+**Copied from >> https://github.com/joshnh/Git-Commands/edit/master/README.md**
+
 *If you are interested in my Git aliases, have a look at my `.bash_profile`, found here: https://github.com/joshnh/bash_profile/blob/master/.bash_profile*
 
 --
@@ -66,4 +68,3 @@ Thanks to
 | `git log --summary` | View changes (detailed) |
 | `git diff [source branch] [target branch}` | Preview changes before merging |
 
-Copied from >> https://github.com/joshnh/Git-Commands/edit/master/README.md
