@@ -58,9 +58,12 @@ _A list of my commonly used Git commands_
 
 ### Inspection & Comparison
 
+Thanks to 
+
 | Command | Description |
 | ------- | ----------- |
 | `git log` | View changes |
 | `git log --summary` | View changes (detailed) |
 | `git diff [source branch] [target branch}` | Preview changes before merging |
 
+Copied from >> https://github.com/joshnh/Git-Commands/edit/master/README.md
